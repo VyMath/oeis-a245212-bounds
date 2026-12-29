@@ -1,0 +1,75 @@
+Initialized 78497 odd primes up to 1000000 (4 threads).
+Self-tests PASSED (exact directed rounding verified across all scales).
+
+=== SUITE 1: ALL ODD n with omega(n) <= 4 (unconditional, all exponents) ===
+a=0, r=1 (omega=1, p0 in [3, inf]): COMPLETE in 0.000 s | nodes=1 | solutions=0
+a=0, r=2 (omega=2, p0 in [3, inf]): COMPLETE in 0.000 s | nodes=1 | solutions=0
+a=0, r=3 (omega=3, p0 in [3, inf]): COMPLETE in 0.002 s | nodes=909 | solutions=0
+  [a=0 r=4] progress 1160/1160 boxes | 51.5s | nodes=10090576
+a=0, r=4 (omega=4, p0 in [3, inf]): COMPLETE in 51.516 s | nodes=10093309 | solutions=0
+
+=== SUITE 2: ALL EVEN n with omega(n) = 3 (r=2), a=1..21 (ALL primes!) ===
+a=1, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.000 s | nodes=87 | solutions=0
+a=2, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.000 s | nodes=105 | solutions=0
+a=3, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.000 s | nodes=141 | solutions=0
+a=4, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=589 | solutions=0
+a=5, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.000 s | nodes=183 | solutions=0
+a=6, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=561 | solutions=0
+a=7, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.000 s | nodes=203 | solutions=0
+a=8, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.000 s | nodes=307 | solutions=0
+a=9, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=449 | solutions=0
+a=10, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=1083 | solutions=0
+a=11, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=663 | solutions=0
+a=12, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=1177 | solutions=0
+a=13, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=673 | solutions=0
+a=14, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=767 | solutions=0
+a=15, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=909 | solutions=0
+a=16, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.002 s | nodes=1761 | solutions=0
+a=17, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=1181 | solutions=0
+a=18, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.003 s | nodes=1857 | solutions=0
+a=19, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.002 s | nodes=1227 | solutions=0
+a=20, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=1051 | solutions=0
+a=21, r=2 (omega=3, p0 in [3, inf]): COMPLETE in 0.001 s | nodes=1183 | solutions=0
+
+=== SUITE 3: EVEN n with omega(n) = 3 (r=2), p0 <= 19, a=22..37 ===
+a=22, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=57 | solutions=0
+a=23, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=41 | solutions=0
+a=24, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=31 | solutions=0
+a=25, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=23 | solutions=0
+a=26, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=25 | solutions=0
+a=27, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=25 | solutions=0
+a=28, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=21 | solutions=0
+a=29, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=19 | solutions=0
+a=30, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=17 | solutions=0
+a=31, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=17 | solutions=0
+a=32, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=17 | solutions=0
+a=33, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=13 | solutions=0
+a=34, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=13 | solutions=0
+a=35, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=13 | solutions=0
+a=36, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=13 | solutions=0
+a=37, r=2 (omega=3, p0 in [3, 19]): COMPLETE in 0.000 s | nodes=13 | solutions=0
+
+=== SUITE 4: ALL EVEN n with omega(n) = 4 (r=3), a in {1..5, 7, 8} (ALL primes!) ===
+a=1, r=3 (omega=4, p0 in [3, inf]): COMPLETE in 0.053 s | nodes=49249 | solutions=0
+a=2, r=3 (omega=4, p0 in [3, inf]): COMPLETE in 0.038 s | nodes=29791 | solutions=0
+a=3, r=3 (omega=4, p0 in [3, inf]): COMPLETE in 0.547 s | nodes=141491 | solutions=0
+  [a=4 r=3] progress 630/630 boxes | 4.9s | nodes=1526792
+a=4, r=3 (omega=4, p0 in [3, inf]): COMPLETE in 4.884 s | nodes=1528707 | solutions=0
+a=5, r=3 (omega=4, p0 in [3, inf]): COMPLETE in 0.200 s | nodes=168321 | solutions=0
+a=7, r=3 (omega=4, p0 in [3, inf]): COMPLETE in 0.240 s | nodes=188251 | solutions=0
+a=8, r=3 (omega=4, p0 in [3, inf]): COMPLETE in 0.284 s | nodes=255275 | solutions=0
+
+=== SUITE 5: EVEN n with omega(n) = 4 (r=3), p0 = 5, a in {6, 9} (completes ALL p_min <= 5!) ===
+a=6, r=3 (omega=4, p0 in [5, 5]): COMPLETE in 0.008 s | nodes=4401 | solutions=0
+a=9, r=3 (omega=4, p0 in [5, 5]): COMPLETE in 0.005 s | nodes=5341 | solutions=0
+
+=== SUITE 6: EVEN n with omega(n) = 4 (r=3), p0 = 7, a in {9..13} ===
+a=9, r=3 (omega=4, p0 in [7, 7]): COMPLETE in 0.011 s | nodes=9251 | solutions=0
+a=10, r=3 (omega=4, p0 in [7, 7]): COMPLETE in 0.003 s | nodes=2079 | solutions=0
+a=11, r=3 (omega=4, p0 in [7, 7]): COMPLETE in 0.004 s | nodes=2889 | solutions=0
+a=12, r=3 (omega=4, p0 in [7, 7]): COMPLETE in 0.006 s | nodes=4587 | solutions=0
+a=13, r=3 (omega=4, p0 in [7, 7]): COMPLETE in 0.008 s | nodes=8509 | solutions=0
+
+====================================================================
+ALL SUITES COMPLETE | GRAND TOTAL NON-POWER-OF-2 SOLUTIONS = 0
+====================================================================

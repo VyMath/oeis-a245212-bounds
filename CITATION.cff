@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these analytic proofs, Lean 4 formalizations, or certified computational bounds, please cite them as below."
+type: software
+title: "Analytic Obstructions and Unconditional Zero-Solution Bounds for OEIS A245212 (Lean 4 + Zero-Float C++/GMP Certification)"
+authors:
+  - family-names: Wang
+    given-names: Haotian
+repository-code: "https://github.com/Vvynot/oeis-a245212-bounds"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+keywords:
+  - OEIS A245212
+  - arithmetic functions
+  - divisor functions
+  - Lean 4
+  - formal verification
+  - branch and bound

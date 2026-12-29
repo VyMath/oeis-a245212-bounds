@@ -1,0 +1,10 @@
+lean/.lake/
+*.olean
+*.ilean
+*.trace
+*.hash
+__pycache__/
+*.pyc
+scripts/prove_a245212
+.DS_Store
+._*

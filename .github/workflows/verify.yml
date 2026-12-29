@@ -1,0 +1,61 @@
+name: Verify Lean 4 Proof and Zero-Float Prover
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify-lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch Mathlib cache and build Lean 4 proof
+        working-directory: lean
+        run: |
+          lake exe cache get
+          lake build MathProof.OEISA245212
+      - name: Audit forbidden tokens and axioms
+        working-directory: lean
+        run: |
+          ! grep -nE '^[[:space:]]*(sorry|admit|axiom|unsafe)\b|\bnative_decide\b' MathProof/OEISA245212.lean | grep -vE '^[0-9]+:[[:space:]]*(--|/-|\*)'
+          lake env lean --stdin << 'LEAN'
+          import MathProof.OEISA245212
+          #print axioms OEISA245212.no_solution_omega_le_two
+          #print axioms OEISA245212.v2_le_two_mul_odd_prime_sub_one
+          #print axioms OEISA245212.prime_pow_dvd_g_sub_sigma
+          LEAN
+
+  verify-cpp-and-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GMP
+        run: sudo apt-get update && sudo apt-get install -y libgmp-dev
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install sympy
+      - name: Compile C++ prover (0 warnings) and run Python exact verifier
+        working-directory: scripts
+        run: |
+          g++ -O3 -fopenmp -Wall -Wextra -std=c++17 prove_a245212.cpp -o prove_a245212 -lgmp -lgmpxx
+          python3 verify.py
+      - run: sha256sum -c SHA256SUMS
+
+  full-cpp-repro:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libgmp-dev
+      - working-directory: scripts
+        run: |
+          g++ -O3 -fopenmp -Wall -Wextra -std=c++17 prove_a245212.cpp -o prove_a245212 -lgmp -lgmpxx
+          ./prove_a245212 | tee proof_master_ci.log
+          grep -q "GRAND TOTAL NON-POWER-OF-2 SOLUTIONS = 0" proof_master_ci.log

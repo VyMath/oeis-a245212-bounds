@@ -1,0 +1,38 @@
+# Clean-room Lean 4 Verification Log: OEISA245212 (v1.0.0)
+Date (UTC): 2026-12-29T17:29:47Z
+Lean version: Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version: Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+Source SHA256: 90103ea44ca533539d4805ee44c0dacbe0ca9f551154a675f758d810efd03ef0  MathProof/OEISA245212.lean
+
+## Forbidden-token scan
+CLEAN: 0 matches
+
+## Fresh lake build (0 precompiled MathProof .olean)
+⚠ [6669/6670] Built MathProof.OEISA245212 (11s)
+warning: MathProof/OEISA245212.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6670/6670] Ran MathProof.OEISA245212:irArts
+warning: MathProof/OEISA245212.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.Data.Nat.Factorization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MathProof/OEISA245212.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6670 jobs).
+
+## Axiom audit (#print axioms)
+'OEISA245212.isA245212Solution_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.isA245212Solution_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.no_solution_two_pow_mul_odd_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.no_solution_squarefree_gt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.no_solution_two_pow_mul_odd_squarefree_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.even_solution_two_pow_dvd_g_sub_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.no_solution_two_pow_mul_odd_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.no_solution_omega_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.v2_le_two_mul_odd_prime_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.prime_pow_dvd_g_sub_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OEISA245212.prime_pow_g_sub_sigma_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
