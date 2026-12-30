@@ -2,7 +2,7 @@
 
 ## 1. Clean-Room Lean 4 Verification (Part I: Theorems A–E)
 ```bash
-git clone https://github.com/Vvynot/oeis-a245212-bounds.git
+git clone https://github.com/VyMath/oeis-a245212-bounds.git
 cd oeis-a245212-bounds/lean
 lake exe cache get
 lake build MathProof.OEISA245212

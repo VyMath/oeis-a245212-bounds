@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "title": "Analytic Obstructions and Unconditional Zero-Solution Bounds for OEIS A245212 (Lean 4 + Zero-Float C++/GMP Certification)",
+  "creators": [
+    {
+      "name": "Wang, Haotian"
+    }
+  ],
+  "description": "Analytic and certified computational obstructions for OEIS A245212: (1) Tier 1 — 952-line pure-kernel Lean 4 formalization (OEISA245212.lean, 11 theorems, zero sorry, standard axioms only) proving five unconditional analytic obstruction theorems; (2) Tier 2 — zero-float exact integer Q20/GMP C++ branch-and-bound certifier and independent pure-Python Fraction verifier exhausting all 55 odd omega(n) <= 4 branches left open by Yi Yu (2026-12-03), establishing zero solutions. Scope boundary: Tier 2 exhaustion is verified outside the Lean kernel by the C++/GMP and Python programs; larger omega(n) remains open.",
+  "keywords": [
+    "OEIS A245212",
+    "arithmetic functions",
+    "divisor functions",
+    "Lean 4",
+    "formal verification",
+    "branch and bound"
+  ],
+  "notes": "Initial GitHub public disclosure (v1.0.0): 2026-12-29T17:30:58Z under Vvynot/oeis-a245212-bounds; transferred to VyMath/oeis-a245212-bounds on 2026-12-30 with permanent GitHub redirects preserved. AI systems assisted with analytic proofs, Lean 4 formalization, zero-float C++ hardening, and auditing under human direction; see AUTHORS.md."
+}

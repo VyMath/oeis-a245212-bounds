@@ -5,9 +5,9 @@ title: "Analytic Obstructions and Unconditional Zero-Solution Bounds for OEIS A2
 authors:
   - family-names: Wang
     given-names: Haotian
-repository-code: "https://github.com/Vvynot/oeis-a245212-bounds"
-version: 1.0.0
-date-released: 2026-12-29
+repository-code: "https://github.com/VyMath/oeis-a245212-bounds"
+version: 1.0.1
+date-released: 2026-12-30
 license: MIT
 keywords:
   - OEIS A245212
