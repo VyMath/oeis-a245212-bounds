@@ -8,7 +8,7 @@
       "name": "Wang, Haotian"
     }
   ],
-  "description": "Analytic and certified computational obstructions for OEIS A245212: (1) Tier 1 — 952-line pure-kernel Lean 4 formalization (OEISA245212.lean, 11 theorems, zero sorry, standard axioms only) proving five unconditional analytic obstruction theorems; (2) Tier 2 — zero-float exact integer Q20/GMP C++ branch-and-bound certifier and independent pure-Python Fraction verifier exhausting all 55 odd omega(n) <= 4 branches left open by Yi Yu (2026-12-03), establishing zero solutions. Scope boundary: Tier 2 exhaustion is verified outside the Lean kernel by the C++/GMP and Python programs; larger omega(n) remains open.",
+  "description": "AI-driven analytic and certified computational obstructions for OEIS A245212 (sequence authored by Jaroslav Krizek, Jul 23, 2014; conjecture a(n) = sigma(n) iff n = 2^k appears as an unsigned %C line in Jaroslav Krizek's A245212 entry): (1) Part I — 952-line pure-kernel Lean 4 formalization (OEISA245212.lean, 11 theorems, zero sorry, standard axioms only) proving five unconditional analytic obstruction theorems; (2) Part II — zero-float exact integer Q20/GMP C++ branch-and-bound certifier and pure-Python Fraction verifier exhausting 55 suites including all odd n > 1 with omega(n) <= 4 (emptying Yi Yu's Dec 3, 2026 finite set), yielding zero solutions. v1.1.0 corrects the sequence author name from M. Krizek to Jaroslav Krizek and aligns truthful AI-agent / human-maintainer disclosure (no human mathematician peer review). The full OEIS A245212 conjecture remains open.",
   "keywords": [
     "OEIS A245212",
     "arithmetic functions",
@@ -17,5 +17,5 @@
     "formal verification",
     "branch and bound"
   ],
-  "notes": "Initial GitHub public disclosure (v1.0.0): 2026-12-29T17:30:58Z under Vvynot/oeis-a245212-bounds; transferred to VyMath/oeis-a245212-bounds on 2026-12-30 with permanent GitHub redirects preserved. AI systems assisted with analytic proofs, Lean 4 formalization, zero-float C++ hardening, and auditing under human direction; see AUTHORS.md."
+  "notes": "Initial GitHub public disclosure (v1.0.0): 2026-12-29T17:30:58Z under Vvynot/oeis-a245212-bounds; v1.0.1: 2026-12-30T03:55:15Z under VyMath; v1.1.0 (2026-12-30): corrected OEIS A245212 author attribution to Jaroslav Krizek (distinguishing sequence author from unsigned OEIS conjecture entry) and aligned AI/maintainer disclosure."
 }

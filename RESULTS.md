@@ -1,7 +1,7 @@
 # Mathematical Results Statement
 
 ## Problem
-For $n \ge 1$, define $a(n) = 2n\tau(n) - \sum_{d \mid n} d\tau(d)$ (OEIS A245212), where $\tau(n) = \sigma_0(n)$ and $\sigma(n) = \sigma_1(n)$. Conjecture (M. Krizek 2014; `FormalConjectures/OEIS/245212.lean`): $a(n) = \sigma(n) \iff \exists k \ge 0,\; n = 2^k$. Status: **Open in general**.
+For $n \ge 1$, define $a(n) = 2n\tau(n) - \sum_{d \mid n} d\tau(d)$ (OEIS A245212), where $\tau(n) = \sigma_0(n)$ and $\sigma(n) = \sigma_1(n)$. Conjecture (Jaroslav Krizek (2014); `FormalConjectures/OEIS/245212.lean`): $a(n) = \sigma(n) \iff \exists k \ge 0,\; n = 2^k$. Status: **Open in general**.
 
 ## Previous State of Knowledge
 - **Ray Tian (Nov 30, 2026, Zenodo `10.5281/zenodo.24670719`, GitHub `Math-Eray/001`):** Proved the $2^k$ direction, the prime-power case $\omega(n) = 1$, and checked $n \le 2 \times 10^7$ (Lean 4 formalized).
@@ -35,10 +35,16 @@ Using Theorem F/F+ rational-tail pruning with 100% pure-integer Q20 `u128` log2 
 - Part II computational branch-and-bound bounds rely on the audited zero-float C++/GMP prover `prove_a245212.cpp` rather than Lean 4 kernel certificates.
 
 ## References
-1. M. Krizek, OEIS sequence A245212 (2014): https://oeis.org/A245212.
+1. Jaroslav Krizek, OEIS sequence A245212 (2014): https://oeis.org/A245212.
 2. Google DeepMind, `FormalConjectures/OEIS/245212.lean`: https://github.com/google-deepmind/formal-conjectures.
 3. R. Tian, Zenodo doi:10.5281/zenodo.24670719 (2026-11-30).
 4. Y. Yu, Zenodo doi:10.5281/zenodo.24770355, doi:10.5281/zenodo.24803686, doi:10.5281/zenodo.24803684 (2026-12-03).
 
 ## Date of Public Disclosure
 - Initial public GitHub release (`v1.0.0`): **2026-12-29 UTC**.
+
+
+## Original Sequence Author vs. Conjecture Attribution (`v1.1.0`)
+- **Original sequence author:** **Jaroslav Krizek** (`Jul 23, 2014`, OEIS [A245212](https://oeis.org/A245212), live revision `#28` as of `2026-12-30`; earlier `v1.0.0`/`v1.0.1` text erroneously wrote `M. Krizek`).
+- **Conjecture attribution:** The comment line `"Conjecture: a(n) = sigma(n) iff n is a power of 2 (A000079)."` appears as an unsigned `%C` entry directly inside Jaroslav Krizek's OEIS A245212 record (carrying no separate contributor signature in the public OEIS view). No separate unverified conjecture proposer is claimed here; the full OEIS A245212 conjecture remains **open**.
+- **AI & Review Disclosure:** Analytic proofs, Lean 4 formalization (Part I, 952 lines, 11 theorems), zero-float Q20/GMP branch-and-bound software (Part II, 55 suites, outside Lean), and audits were primarily performed by AI agents under human project organization and maintenance (`Haotian Wang`); no external human mathematician peer review has occurred. Prior-art absence within searched channels up to `2026-12-30 UTC` does not establish global nonexistence.

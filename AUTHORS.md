@@ -1,9 +1,11 @@
-# Authors and Disclosure of AI Assistance
+# Authors, Maintainer Role, and AI-Assistance Disclosure
 
-## Author
-- **Haotian Wang** (GitHub: [`Vvynot`](https://github.com/Vvynot))
+- **Project Organizer & Maintainer:** Haotian Wang (`Vvynot` / `VyMath`)
+  - GitHub noreply contact: `215353709+Vvynot@users.noreply.github.com`
+  - Role: project direction, repository organization, release maintenance, public archival, and workflow governance.
 
-No institutional endorsement, external collaborators, or external affiliations are claimed in this archive.
-
-## Disclosure of Automated and AI Assistance
-AI assistants and automated verification tools (Lean 4.37.1, C++/GMP/OpenMP, Python exact `Fraction` and `SymPy`, and automated prior-art auditing) were used in developing the analytic obstructions, hardening the zero-float integer Q20 branch-and-bound prover, and formalizing Tier-1 Theorems A–E in Lean 4. All Lean theorems are kernel-verified (`0 sorry`, `0 native_decide`, standard axioms only), and the computational branch-and-bound bounds are verified with zero floating-point pruning plus independent pure-Python `Fraction` cross-checks.
+## Transparent Role & AI Disclosure
+- **Mathematical discovery, proof/algorithm construction, formalization, verification scripting, and technical auditing** in this repository were **primarily performed by AI agents** operating under human project organization and maintenance.
+- `Haotian Wang` is listed in human-only repository/archival metadata fields (`CITATION.cff`, `.zenodo.json`) as the responsible human maintainer; this listing does **not** claim manual human derivation of the proofs or domain-expert human mathematician peer review.
+- **Human peer review status:** No external human mathematician peer review has been performed on this archive. Part I (11 analytic theorems) is verified by Lean 4.37.1 (`0 sorry`, standard axioms); Part II (55 zero-solution suites including odd `ω(n) <= 4`) is verified by zero-float integer Q20/GMP C++ branch-and-bound and pure-Python `Fraction` checks outside Lean.
+- No institutional endorsement, academic affiliation, or external co-authorship is claimed.

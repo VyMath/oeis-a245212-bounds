@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25777484.svg)](https://doi.org/10.5281/zenodo.25777484)
 
-OEIS **A245212** (M. Krizek 2014; formalized as an open conjecture in `google-deepmind/formal-conjectures`, `FormalConjectures/OEIS/245212.lean`) asks whether the equation
+OEIS **A245212** (Jaroslav Krizek (2014); formalized as an open conjecture in `google-deepmind/formal-conjectures`, `FormalConjectures/OEIS/245212.lean`) asks whether the equation
 $$2 n \tau(n) - \sum_{d \mid n} d \tau(d) = \sigma(n)$$
 holds if and only if $n = 2^k$ ($k \ge 0$). The full conjecture remains **open**.
 
