@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/VyMath/oeis-a245212-bounds"
 version: 1.0.1
 date-released: 2026-12-30
+doi: 10.5281/zenodo.25777484
 license: MIT
 keywords:
   - OEIS A245212
